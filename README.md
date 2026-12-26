@@ -28,7 +28,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-stats.aika.dev/api?username=onewhitethreee&theme=vue&show_icons=true&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=onewhitethreee&theme=vue&show_icons=true&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=onewhitethreee&theme=vue"/>
 </div>
 
